@@ -2,7 +2,7 @@
 
 Isn't that a **haphazard** rating system blunder?  Is the "...difference in the rating..." the only **contributing** factor?  Is this Catch-22 because in order to get higher rating, you need to play someone with higher rating?  Yes, because where do people start?  There are approximately **10^50** possible and legal states in chess.  Why not minimize the number of states by changing the representation of the game into a combination of nonlinear and linear functions that can describe the full essence of the game in a compact yet comptable form?  Wouldn't it be great if the functions that were undermining the computation were white box rather than the typical black box shallow classifier?  
 
-Using a Bayesian Belief Network for unsupervised feature learning that are eventually compiled into arithmetic circuits, I will be using prior work from Chavira [2] taking a NP-Hard problem of exact inference and trimming it down into a LUT.
+Using a Bayesian Belief Network for unsupervised high, mid, and low-level feature learning that are eventually compiled into arithmetic circuits, I will be using prior work from Chavira [2] taking a NP-Hard problem of exact inference and trimming it down into a LUT.
 
 [1] Elo rating system - Wikipedia, the free encyclopedia. http://en.wikipedia.org/wiki/Elo_rating_system (Visited on 04/22/2015)
 
