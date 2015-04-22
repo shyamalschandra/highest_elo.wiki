@@ -12,7 +12,7 @@ What is a chunk in this case and how long does it take to "learn" chunks and how
 
 [2] Mark Chavira, Adnan Darwiche, and Manfred Jaeger.  Compiling Relational Bayesian Networks for Exact Inference.  In Journal of Artificial Intelligence Research, Vol 17, pages 229-264, 2002.  http://reasoning.cs.ucla.edu/fetch.php?id=17&type=pdf
 
-[3] Sebastian Thrun.  Learning To Play the Game of Chess.  Advances in Neural Information Processing Systems 7, 1995.
+[3] Sebastian Thrun.  Learning To Play the Game of Chess.  Advances in Neural Information Processing Systems 7, 1995. http://robots.stanford.edu/papers/thrun.nips7.neuro-chess.html
 
 [4] Herbert A. Simon - Wikipedia. https://en.wikipedia.org/wiki/Herbert_A._Simon (Visited on 04/22/2015)
 
