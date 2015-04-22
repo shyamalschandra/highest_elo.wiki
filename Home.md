@@ -6,7 +6,7 @@ Using a Bayesian Belief Network for unsupervised high, mid, and low-level featur
 
 > A chess expert was said to have learned about 50,000 chunks or chess position patterns. [4]
 
-What is a chunk in this case and how long does it take to "learn" chunks and how long does it take to come to that state of play -- highest ELO in the world [3]?
+What is a chunk in this case and how long does it take to "learn" chunks of different types and how long does it take to come to that state of play -- highest ELO in the world [3]?
 
 [1] Elo rating system - Wikipedia. http://en.wikipedia.org/wiki/Elo_rating_system (Visited on 04/22/2015)
 
