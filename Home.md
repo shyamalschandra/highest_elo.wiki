@@ -4,12 +4,14 @@ Isn't that a **haphazard** rating system blunder?  Is the "...difference in the 
 
 Using a Bayesian Belief Network for unsupervised high, mid, and low-level feature learning that are eventually compiled into arithmetic circuits while in tandem into delta moves (both integration and differentation) to see macro patterns for long-term planning, I will be using prior work in theory (non-chess related) from Chavira [2] taking a NP-Hard problem of exact inference and trimming it down into a LUT.
 
-> A chess expert was said to have learned about 50,000 chunks or chess position patterns.
+> A chess expert was said to have learned about 50,000 chunks or chess position patterns. [4]
 
 What is a chunk in this case and how long does it take to "learn" chunks and how long does it take to come to that state of play -- highest ELO in the world [3]?
 
-[1] Elo rating system - Wikipedia, the free encyclopedia. http://en.wikipedia.org/wiki/Elo_rating_system (Visited on 04/22/2015)
+[1] Elo rating system - Wikipedia. http://en.wikipedia.org/wiki/Elo_rating_system (Visited on 04/22/2015)
 
 [2] Mark Chavira, Adnan Darwiche, and Manfred Jaeger.  Compiling Relational Bayesian Networks for Exact Inference.  In Journal of Artificial Intelligence Research, Vol 17, pages 229-264, 2002.  http://reasoning.cs.ucla.edu/fetch.php?id=17&type=pdf
 
 [3] Sebastian Thrun.  Learning To Play the Game of Chess.  Advances in Neural Information Processing Systems 7, 1995.
+
+[4] Herbert A. Simon - Wikipedia. https://en.wikipedia.org/wiki/Herbert_A._Simon (Visited on 04/22/2015)
