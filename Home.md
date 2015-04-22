@@ -1,6 +1,6 @@
 > "The difference in the ratings between two players serves as a predictor of the outcome of a match." [1]
 
-Isn't that a **haphazard** rating system blunder?  Is the "...outcome of the match..." the only **contributing** factor?  There are approximately **10^50** possible and correct states in chess.  Why not minimize the number of states by changing the representation of the game into a combination of nonlinear and linear functions that can describe the full essence of the game?
+Isn't that a **haphazard** rating system blunder?  Is the "...difference in the rating..." the only **contributing** factor?  Is this Catch-22 because in order to get higher rating, you need to play someone with higher rating?  Yes, because where do people start?  There are approximately **10^50** possible and correct states in chess.  Why not minimize the number of states by changing the representation of the game into a combination of nonlinear and linear functions that can describe the full essence of the game?
 
 [1] Elo rating system - Wikipedia, the free encyclopedia. http://en.wikipedia.org/wiki/Elo_rating_system (Visited on 04/22/2015)
 
