@@ -11,6 +11,7 @@ Using a Bayesian Belief Network for unsupervised high, mid, and low-level featur
 What is a chunk in this case and how long does it take to "learn" chunks of different types and how long does it take to come to that state of play -- highest ELO in the world [3]?
 
 Four integral parts:
+
 1. Feature Selection
 2. Structural Learning
 3. Temporal Learning
