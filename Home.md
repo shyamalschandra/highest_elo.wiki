@@ -2,7 +2,7 @@
 
 Isn't that a **haphazard** rating system blunder?  Is the "...difference in the rating..." the only **contributing** factor?  Is this Catch-22 because in order to get higher rating, you need to play someone with higher rating?  Yes, because where do people start?  There are approximately **10^50** possible and legal states in chess.  Why not minimize the number of states by changing the representation of the game into a combination of nonlinear and linear functions that can describe the full essence of the game in a compact yet comptable form?  Wouldn't it be great if the functions that were undermining the computation were white box rather than the typical black box shallow classifier?  
 
-Using a Bayesian Belief Network for unsupervised high, mid, and low-level feature learning that are eventually compiled into arithmetic circuits, I will be using prior work in theory (non-chess related) from Chavira [2] taking a NP-Hard problem of exact inference and trimming it down into a LUT.
+Using a Bayesian Belief Network for unsupervised high, mid, and low-level feature learning that are eventually compiled into arithmetic circuits while in tandem into delta moves (both integration and differentation) to see macro patterns for long-term planning, I will be using prior work in theory (non-chess related) from Chavira [2] taking a NP-Hard problem of exact inference and trimming it down into a LUT.
 
 > A chess expert was said to have learned about 50,000 chunks or chess position patterns.
 
